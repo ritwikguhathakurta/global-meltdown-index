@@ -58,10 +58,10 @@ export default function AboutPage() {
       <p className="text-text-dim">
         Anyone who wants a leading-indicator read on systemic financial risk — and the India market regime
         specifically — without waiting for a lagging headline to confirm it. See the{" "}
-        <Link href="/dashboard/methodology" className="text-accent hover:underline">
+        <Link href="/methodology" className="text-accent hover:underline">
           methodology
         </Link>{" "}
-        for how each engine and the composite score are built.
+        for how the composite score is built.
       </p>
 
       <p className="mt-10 text-xs text-text-dim">
