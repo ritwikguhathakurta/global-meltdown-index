@@ -313,7 +313,7 @@ export default async function HomePage() {
         <Link href="/signup" className="rounded bg-accent px-5 py-2.5 text-sm font-medium text-[#061018] hover:opacity-90">
           Start free trial
         </Link>
-        <Link href="/dashboard/methodology" className="text-sm text-text-dim hover:text-text">
+        <Link href="/methodology" className="text-sm text-text-dim hover:text-text">
           Read the methodology →
         </Link>
         <Link href="/about" className="text-sm text-text-dim hover:text-text">
